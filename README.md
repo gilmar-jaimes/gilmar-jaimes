@@ -12,10 +12,16 @@
 ## 🛠️ Technical Skills
 | Category         | Technologies/Tools                                                                 |
 |------------------|------------------------------------------------------------------------------------|
-| **Networking**   | Cisco IOS/XR, SR, MPLS, BGP, OSPF, IS-IS, DWDM, VXLAN, Segment Routing, QoS            |
-| **Automation**   | Python, Ansible, Cisco NSO, NETCONF/YANG, REST APIs, Jinja2, Git                  |
+| **Networking**   | Cisco IOS/XR, SR, MPLS, BGP, OSPF, IS-IS, DWDM, VXLAN, Segment Routing, QoS        |
+| **Automation**   | Python, Ansible, Cisco NSO, NETCONF/YANG, REST APIs, Jinja2, Git                   |
 | **Tools**        | Wireshark, GNS3, EVE-NG, Linux, Postman, CI/CD pipelines                           |
-| **Certifications** | [CCNP Service Provider](#), [CCNP Enterprise](#), [Cisco DevNet Professional](#) |
+
+
+## 📜 Certifications
+[![CCNP Service Provider](https://img.shields.io/badge/CCNP-Service%20Provider-007396)](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/professional/ccnp-service-provider.html)
+[![CCNP Enterprise](https://img.shields.io/badge/CCNP-Enterprise-007396)](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/professional/ccnp-enterprise.html)
+[![Cisco DevNet Professional](https://img.shields.io/badge/Cisco-DevNet%20Professional-007396)](https://developer.cisco.com/certification/devnet-professional/)
+|
 
 ---
 
