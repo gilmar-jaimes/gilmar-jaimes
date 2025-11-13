@@ -1,16 +1,46 @@
 ## Hi there 👋
 
-<!--
-**gilmar-jaimes/gilmar-jaimes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# [Gilmar Jaimes]
+**Senior Network Engineer | Service Provider & Automation Specialist**
 
-Here are some ideas to get you started:
+🔹 15+ years in network engineering, design, and leadership
+🔹 Cisco CCNP Service Provider, CCNP Enterprise, DevNet Professional
+🔹 Expertise: Cisco NSO, DWDM, Python, YANG, NETCONF, RESTCONF
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Technical Skills
+| Category         | Technologies/Tools                                                                 |
+|------------------|------------------------------------------------------------------------------------|
+| **Networking**   | Cisco IOS/XR, SR, MPLS, BGP, OSPF, IS-IS, DWDM, VXLAN, Segment Routing, QoS            |
+| **Automation**   | Python, Ansible, Cisco NSO, NETCONF/YANG, REST APIs, Jinja2, Git                  |
+| **Tools**        | Wireshark, GNS3, EVE-NG, Linux, Postman, CI/CD pipelines                           |
+| **Certifications** | [CCNP Service Provider](#), [CCNP Enterprise](#), [Cisco DevNet Professional](#) |
+
+---
+
+## 🏢 Professional Experience
+- **Team Leadership:** Led a team of network engineers, mentored junior staff, and coordinated cross-functional projects.
+- **Network Design & Implementation:** Designed and deployed service provider networks, DWDM solutions, and automation frameworks.
+- **Troubleshooting & Support:** Analyzed complex network issues, interacted with vendors, and resolved critical outages.
+- **Vendor Relations:** Collaborated with Cisco, NOKIA, and optical equipment providers for solution design and support.
+
+---
+
+## 📂 Featured Projects
+| Project                                      | Description                                                                         | Technologies Used               |
+|----------------------------------------------|-------------------------------------------------------------------------------------|----------------------------------|
+| [Cisco NSO Service Package for L3VPN Automation] | Automated L3VPN provisioning using Cisco NSO, reducing deployment time by 70%.     | Cisco NSO, Python, YANG          |
+| [Network Device Backup & Compliance Scripts] | Python scripts for automated backup, compliance checks, and reporting.             | Python, NETCONF, RESTCONF        |
+| [DWDM Network Design Template]         | Reusable template for DWDM network design, including capacity planning and ROI.   | DWDM, Excel, Visio               |
+
+*(Replace "link" with actual repository links or local paths.)*
+
+---
+
+## 📫 Let’s Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/gilmarjaimes/)
+[![Email](https://img.shields.io/badge/Email-Me-red)](mailto:gilmar.jaimes@gmail.com)
+
+---
+*"Networking the world, one packet at a time."*
