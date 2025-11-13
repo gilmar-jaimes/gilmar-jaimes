@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# [Gilmar Jaimes]
+# Gilmar Jaimes
 **Senior Network Engineer | Service Provider & Automation Specialist**
 
 🔹 15+ years in network engineering, design, and leadership
