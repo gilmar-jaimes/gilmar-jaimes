@@ -21,7 +21,9 @@
 [![CCNP Service Provider](https://img.shields.io/badge/CCNP-Service%20Provider-007396)](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/professional/ccnp-service-provider.html)
 [![CCNP Enterprise](https://img.shields.io/badge/CCNP-Enterprise-007396)](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/professional/ccnp-enterprise.html)
 [![Cisco DevNet Professional](https://img.shields.io/badge/Cisco-DevNet%20Professional-007396)](https://developer.cisco.com/certification/devnet-professional/)
-|
+
+
+[![Credly Profile](https://img.shields.io/badge/Credly-Profile-blue?logo=credly)](https://www.credly.com/users/gilmar-jaimes)
 
 ---
 
